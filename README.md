@@ -11,12 +11,6 @@ A lightweight CSS theme for Vencord that aligns your own Discord messages to the
 
 Inspired by the chat interface of KakaoTalk and other messaging applications.
 
-## Preview
-
-![Chat Preview](screenshots/preview.png)
-
-![Reply Preview](screenshots/reply.png)
-
 ## Features
 
 - Right-aligned outgoing messages
