@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **ThemeAttributes 플러그인 활성화 필수!**
+>
+> Vencord → Plugins → ThemeAttributes를 활성화해 주세요.
+> 비활성화 시 메시지와 프로필 사진이 겹칠 수 있습니다.
+
 # RightAlignOwnMessages for Vencord
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
