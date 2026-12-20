@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **ThemeAttributes plugin is required!**
+>
+> Enable it in Vencord → Plugins → ThemeAttributes.
+> Without it, messages may overlap with avatars.****
+
 # RightAlignOwnMessages for Vencord
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
