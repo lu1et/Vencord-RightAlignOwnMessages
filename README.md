@@ -6,7 +6,7 @@
 
 # RightAlignOwnMessages for Vencord
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.0.2-blue)
 ![Status](https://img.shields.io/badge/status-stable-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![CSS](https://img.shields.io/badge/pure-CSS-1572B6)
