@@ -1,9 +1,10 @@
 /**
  * @name RightAlignMessages
- * @version 0.2.10
- * @description Right-aligned own messages. Requires ThemeAttributes.
+ * @version 1.0.2
+ * @description Right-aligned own messages. Enable ThemeAttributes in Vencord > Plugins.
  */
 :root {
+    --ram-chat-padding: clamp(8px, 8% - 32px, 128px);
     --own-bubble: #5865f2;
     --other-bubble: #ffffff12;
     --bubble-radius: 12px;
@@ -20,7 +21,11 @@
     --reply-line-radius: 6px;
 }
 
-[id^="message-content-"]:not(:empty) {
+.theme-light {
+    --other-bubble: #17213912;
+}
+
+[data-is-self] [id^="message-content-"]:not(:empty) {
     display: block;
     width: fit-content;
     max-width: var(--bubble-width);
@@ -175,4 +180,26 @@
     border-top-right-radius: var(--reply-line-radius) !important;
     box-sizing: border-box !important;
     pointer-events: none !important;
+}
+
+[data-list-id="chat-messages"] > [id^="chat-messages-"]:has([data-is-self]),
+[class*="chatContent_"]:has([data-list-id="chat-messages"] [data-is-self]) form:has([class*="channelTextArea_"]) {
+    padding-inline: var(--ram-chat-padding) !important;
+    box-sizing: border-box;
+}
+
+[data-is-self="true"] [id^="message-accessories-"] > :is(
+    [class*="sticker" i],
+    [src*="/stickers/"],
+    :has([class*="sticker" i], [src*="/stickers/"])
+),
+[data-is-self="true"] :is(
+    [class*="stickerContainer_"],
+    [class*="stickerWrapper_"],
+    [class*="stickerAccessory_"]
+):not([class*="repliedMessage_"] *) {
+    width: fit-content !important;
+    max-width: 100%;
+    margin-inline: auto 0 !important;
+    justify-self: end !important;
 }
